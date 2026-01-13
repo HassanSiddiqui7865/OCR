@@ -1,0 +1,18 @@
+# FastAPI and server
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+
+# OCR Library
+easyocr>=1.7.0
+
+# PDF Processing
+pdf2image>=1.16.3
+Pillow>=10.0.0
+
+# Image Processing
+numpy>=2.0.0,<3.0.0
+opencv-python>=4.8.0
+
+# Data validation
+pydantic>=2.10.0
